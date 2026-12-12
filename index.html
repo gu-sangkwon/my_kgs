@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>권구상의 프로필 페이지</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common.css">
+<style>
+:root{--r2:#A81212;--ga:#000;--bl2:#8a8a96;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--r2:#8F0E0E;--ga:#f6f6f8;--bl2:#fff}}
+:root[data-theme="light"]{--r2:#8F0E0E;--ga:#f6f6f8;--bl2:#fff}
+*,*::before,*::after{box-sizing:inherit}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(135deg,var(--ga),var(--gb2),var(--gc),var(--gd),var(--ga));background-size:400% 400%;animation:bgm 32s ease-in-out infinite}
+.blob{position:absolute;width:46vmax;height:46vmax;border-radius:50%;filter:blur(100px);animation:fl 24s ease-in-out infinite alternate}
+.b1{background:var(--bl1);top:-18%;left:-12%;opacity:.4}
+.b2{background:var(--bl2);bottom:-22%;right:-12%;opacity:.09;animation-delay:-9s}
+.b3{background:var(--r);top:42%;left:52%;width:24vmax;height:24vmax;opacity:.1;animation-delay:-15s}
+.geo{position:absolute;aspect-ratio:1;background:var(--gb);clip-path:polygon(30% 0,70% 0,100% 30%,100% 70%,70% 100%,30% 100%,0 70%,0 30%);animation:sp 60s linear infinite}
+.geo::after{content:"";position:absolute;inset:3px;background:var(--bg);clip-path:inherit}
+.g1{width:230px;top:12%;right:8%}
+.g2{width:110px;bottom:18%;left:7%;animation-duration:45s}
+.g3{width:170px;top:64%;right:34%;animation-duration:75s;opacity:.7}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px;width:100%}
+.hero{min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;position:relative}
+.eyebrow{display:inline-block;font-size:clamp(18px,2.4vw,26px);color:var(--r);margin-bottom:14px}
+h1{font-size:clamp(46px,10.5vw,130px);line-height:1.04;font-weight:900;letter-spacing:-.05em;margin:0 0 22px;background:linear-gradient(100deg,var(--tx) 0%,var(--r) 38%,var(--r2) 62%,var(--tx) 100%);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gr 7s linear infinite}
+.hero p{max-width:30em;margin:0 auto;color:var(--mu);font-size:clamp(17px,2.2vw,22px)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px}
+.pills span,.tags span{padding:6px 16px;border-radius:8px;background:var(--chip);font-weight:700;font-size:15px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:transform .3s,box-shadow .3s}
+.pills span::before,.tags span::before{content:"# ";color:var(--r)}
+.pills span:hover,.tags span:hover{transform:translateY(-4px);box-shadow:0 0 22px var(--sh)}
+.scroll{position:absolute;bottom:max(28px,env(safe-area-inset-bottom,0px));left:50%;translate:-50% 0;display:grid;justify-items:center;gap:8px;color:var(--mu);font-size:13px;text-decoration:none;letter-spacing:.2em}
+.mouse{width:26px;height:42px;border:2px solid var(--mu);border-radius:14px;position:relative}
+.mouse::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--r);animation:wh 1.6s ease-in-out infinite}
+.chev{width:14px;height:14px;border-right:2px solid var(--mu);border-bottom:2px solid var(--mu);rotate:45deg;animation:bn 1.6s ease-in-out infinite}
+@keyframes bn{50%{translate:0 5px}}
+section{padding:100px 0}
+.rd{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 18px;margin-bottom:10px}
+.rd .ttl{font-size:clamp(44px,8vw,92px);line-height:1.05;color:var(--r)}
+.rd span:last-child{font-size:clamp(20px,3vw,32px);font-weight:700}
+.bar{height:10px;background:var(--tx);opacity:.88;width:min(100%,520px);margin-bottom:28px;border-radius:2px}
+.glass{background:var(--gl);border:1px solid var(--gb);border-radius:24px;padding:28px;backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.hv:hover{transform:translateY(-10px) scale(1.025);border-color:var(--r);box-shadow:0 0 0 1px var(--r),0 0 28px var(--sh),0 0 64px var(--sh)}
+.glass h3{margin:0 0 10px;font-size:21px;line-height:1.4}
+.idx{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:22px}
+.oc{position:relative;aspect-ratio:1/1;display:grid;place-content:center;text-align:center;gap:4px;padding:18px;overflow:hidden;text-decoration:none;color:inherit;background:var(--gl);border:1px solid var(--gb);border-radius:4px;backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);transition:transform .35s,box-shadow .35s,border-color .35s}
+.oc::before{content:"";position:absolute;left:0;top:0;width:0;height:4px;background:var(--r);transition:width .4s}
+.oc:hover{transform:translateY(-8px) scale(1.04);border-color:var(--r);box-shadow:0 0 0 1px var(--r),0 0 28px var(--sh)}
+.oc:hover::before{width:100%}
+.oc i{font-style:normal;font-size:30px;line-height:1.2}
+.oc b{font:400 clamp(26px,3.6vw,38px)/1.1 Anton,sans-serif;color:var(--r);text-transform:uppercase}
+.oc span{font-weight:500}
+.top{display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px;align-items:start}
+.ph{position:relative;margin:0;aspect-ratio:280/410;border-radius:14px;overflow:hidden;border:1px solid var(--gb);background:linear-gradient(160deg,var(--gd),var(--ga));display:grid;place-items:center}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.ph:hover img{transform:scale(1.06)}
+.ph.miss::after{content:attr(data-label);font:400 28px Anton,"Noto Sans KR",sans-serif;color:var(--r);text-align:center;padding:0 12px;text-transform:uppercase}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th,td{padding:14px 12px;text-align:left;border-bottom:1px solid var(--gb)}
+thead th{color:var(--mu);font-weight:500;font-size:14px;border-bottom:2px solid var(--r)}
+tbody td:first-child{font-weight:700;width:34%;color:var(--mu)}
+tbody tr{transition:background .25s}
+tbody tr:hover{background:var(--gl)}
+a.lk{color:var(--tx);text-decoration:none;border-bottom:1px solid var(--r);transition:color .25s}
+a.lk:hover{color:var(--r)}
+.hob{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.hob .ph{aspect-ratio:4/5;margin-top:14px;cursor:pointer}
+.hob h3{margin:0}
+.quote{font-size:clamp(20px,3vw,30px);font-weight:700;line-height:1.5;margin:0 0 22px;padding-left:18px;border-left:6px solid var(--r)}
+.soul{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.soul small{color:var(--mu);font-size:15px}
+.soul b{font-size:clamp(22px,3vw,30px)}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.links a{display:block;text-decoration:none;color:inherit}
+.links .arr{display:inline-block;margin-top:10px;color:var(--r);font-weight:700;transition:transform .3s}
+.links a:hover .arr{transform:translateX(8px)}
+.links p{margin:0;color:var(--mu);font-size:15.5px}
+footer{padding:30px 0 70px;text-align:center;color:var(--mu);font-size:14px}
+#toTop{position:fixed;right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));width:52px;height:52px;display:grid;place-items:center;background:var(--r);color:#fff;font:400 16px Anton,sans-serif;text-decoration:none;clip-path:polygon(30% 0,70% 0,100% 30%,100% 70%,70% 100%,30% 100%,0 70%,0 30%);transition:transform .3s;z-index:5}
+#toTop:hover{transform:scale(1.12)}
+.fu{opacity:0;transform:translateY(44px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1),border-color .35s,box-shadow .35s;transition-delay:var(--d,0s)}
+.fu.in{opacity:1;transform:none}
+.fu.in:hover{transition-delay:0s}
+@media (max-width:760px){.wrap{padding:0 20px}section{padding:72px 0}.top{grid-template-columns:1fr}.ph.me{max-width:280px}}
+@media (prefers-reduced-motion:reduce){.bg,.blob,.geo,h1,.mouse::after,.chev{animation:none}.fu{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body class="main">
+<div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="geo g1"></div><div class="geo g2"></div><div class="geo g3"></div></div>
+
+<header class="hero"><div class="wrap">
+<span class="eyebrow fu">Profile</span>
+<h1 class="fu" style="--d:.15s">권구상의 프로필</h1>
+<p class="fu" style="--d:.3s">한성대학교 AI소프트웨어학과</p>
+<div class="pills fu" style="--d:.45s"><span>INTP</span><span>헬스</span><span>격투기</span><span>스키</span></div>
+</div>
+<a class="scroll" href="#idx" aria-label="아래로 스크롤"><span class="mouse"></span><span class="chev"></span></a>
+</header>
+
+<section id="idx" style="padding-top:60px"><div class="wrap">
+<div class="rd fu"><span class="ttl">Index</span></div><div class="bar fu"></div>
+<nav class="idx" aria-label="목차">
+<a class="oc fu" href="#info"><i>👤</i><b>Round 1</b><span>기본 정보</span></a>
+<a class="oc fu" style="--d:.08s" href="#hobby"><i>🏋️</i><b>Round 2</b><span>취미</span></a>
+<a class="oc fu" style="--d:.16s" href="#tmi"><i>🍚</i><b>Round 3</b><span>TMI</span></a>
+<a class="oc fu" style="--d:.24s" href="#go"><i>🔗</i><b>Round 4</b><span>바로가기</span></a>
+</nav></div></section>
+
+<section id="info"><div class="wrap">
+<div class="rd fu"><span class="ttl">Round 1</span><span>기본 정보</span></div><div class="bar fu"></div>
+<div class="top">
+<figure class="ph me fu" data-label="권구상"><img src="me.jpg" alt="권구상 프로필 사진" title="권구상 사진" width="280" height="410"></figure>
+<div class="glass tw fu" style="--d:.1s"><table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>이름</td><td>권구상</td></tr>
+<tr><td>나이</td><td>24세 (만 23세)</td></tr>
+<tr><td>학교 및 학과</td><td>한성대학교 AI소프트웨어학과</td></tr>
+<tr><td>MBTI</td><td>INTP</td></tr>
+<tr><td>특기</td><td>손재주가 좋음</td></tr>
+<tr><td>인스타그램</td><td><a class="lk" href="https://www.instagram.com/kwongusang" target="_blank" rel="noopener">@kwongusang</a></td></tr>
+<tr><td>카카오톡</td><td><a class="lk" href="https://open.kakao.com/o/sBXMa6Pi" target="_blank" rel="noopener">권구상 1:1 오픈채팅</a></td></tr>
+</tbody></table></div>
+</div></div></section>
+
+<section id="hobby"><div class="wrap">
+<div class="rd fu"><span class="ttl">Round 2</span><span>취미</span></div><div class="bar fu"></div>
+<div class="hob">
+<article class="glass hv fu"><h3>헬스 (웨이트 트레이닝)</h3><figure class="ph" data-label="Health"><img src="health.jpg" alt="헬스 사진" title="헬스 사진" width="200" height="250"></figure></article>
+<article class="glass hv fu" style="--d:.1s"><h3>격투기</h3><figure class="ph" data-label="MMA"><img src="mma.jpg" alt="mma사진" title="mma 사진" width="200" height="250"></figure></article>
+<article class="glass hv fu" style="--d:.2s"><h3>스키</h3><figure class="ph" data-label="Ski"><img src="ski.jpg" alt="스키 사진" title="스키 사진" width="200" height="250"></figure></article>
+</div></div></section>
+
+<section id="tmi"><div class="wrap">
+<div class="rd fu"><span class="ttl">Round 3</span><span>나만의 TMI &amp; 소울푸드</span></div><div class="bar fu"></div>
+<aside class="glass hv fu">
+<p class="quote">“얼마전에 집가다가 고양이랑 눈싸움하다 싸우면 질것 같아서 도망침”</p>
+<div class="soul"><small>소울푸드</small><div class="tags"><span>제육볶음</span></div></div>
+</aside></div></section>
+
+<section id="go"><div class="wrap">
+<div class="rd fu"><span class="ttl">Round 4</span><span>페이지 바로가기</span></div><div class="bar fu"></div>
+<nav class="links" aria-label="바로가기">
+<a class="glass hv fu" href="timetable.html" target="_blank" rel="noopener"><h3>나의 강의 시간표 보기 (새 창)</h3><p>월~토 시간표와 요일별 투두 리스트</p><span class="arr">보러 가기 →</span></a>
+<a class="glass hv fu" style="--d:.08s" href="portfolio.html" target="_blank" rel="noopener"><h3>업무 포트폴리오 (새 창)</h3><p>전력 회로 설계, PCB 테스트, 국책과제 관리, Nextion HMI, 시리얼·SNMP 통신</p><span class="arr">보러 가기 →</span></a>
+<a class="glass hv fu" style="--d:.16s" href="hansung-ai-sw.html" target="_blank" rel="noopener"><h3>한성대학교 AI·소프트웨어학과 소개 (새 창)</h3><p>커리큘럼, 관련 취업 분야, 입시 방법</p><span class="arr">보러 가기 →</span></a>
+<a class="glass hv fu" style="--d:.24s" href="platform-signup.html" target="_blank" rel="noopener"><h3>Who is the Winner (격투기선수 분석 플랫폼) (새 창)</h3><p>AI를 활용한 종합격투기 선수 분석 플랫폼 회원가입</p><span class="arr">가입하러 가기 →</span></a>
+</nav></div></section>
+
+<footer>권구상의 프로필 페이지</footer>
+<a id="toTop" href="#" aria-label="맨 위로">UP</a>
+
+
+<script src="common.js" defer></script>
+</body>
+</html>
