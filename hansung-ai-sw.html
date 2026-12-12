@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>한성대학교 AI·소프트웨어학과 소개</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common.css">
+<style>
+:root{--r2:#A81212;--k1:#FFD23D;--k2:#FF5A5A;--k3:#C9C9D1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--r2:#8F0E0E;--k1:#B58A00;--k2:#D81414;--k3:#5A5A66}}
+:root[data-theme="light"]{--r2:#E8610A;--k1:#B58A00;--k2:#D81414;--k3:#5A5A66}
+*,*::before,*::after{box-sizing:inherit}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(135deg,var(--ga),var(--gb2),var(--gc),var(--gd),var(--ga));background-size:400% 400%;animation:bgm 32s ease-in-out infinite}
+.blob{position:absolute;width:46vmax;height:46vmax;border-radius:50%;filter:blur(100px);opacity:.4;animation:fl 24s ease-in-out infinite alternate}
+.b1{background:var(--bl1);top:-18%;left:-12%;opacity:.4}
+.b2{background:var(--bl2);bottom:-22%;right:-12%;opacity:.09;animation-delay:-9s}
+.b3{background:var(--r);top:42%;left:52%;width:24vmax;height:24vmax;opacity:.1;animation-delay:-15s}
+.geo{position:absolute;aspect-ratio:1;background:var(--gb);clip-path:polygon(30% 0,70% 0,100% 30%,100% 70%,70% 100%,30% 100%,0 70%,0 30%);animation:sp 60s linear infinite}
+.geo::after{content:"";position:absolute;inset:3px;background:var(--bg);clip-path:inherit}
+.g1{width:230px;top:12%;right:8%}
+.g2{width:110px;bottom:18%;left:7%;animation-duration:45s}
+.g3{width:170px;top:64%;right:34%;animation-duration:75s;opacity:.7}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px;width:100%}
+.hero{min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;position:relative}
+.eyebrow{display:inline-block;font-size:clamp(18px,2.4vw,26px);color:var(--r);margin-bottom:14px}
+h1{font-size:clamp(46px,10.5vw,130px);line-height:1.04;font-weight:900;letter-spacing:-.05em;margin:0 0 22px;background:linear-gradient(100deg,var(--tx) 0%,var(--r) 38%,var(--r2) 62%,var(--tx) 100%);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gr 7s linear infinite}
+.hero p{max-width:30em;margin:0 auto;color:var(--mu);font-size:clamp(17px,2.2vw,22px)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px}
+.pills a{padding:7px 18px;border-radius:8px;background:var(--chip);color:var(--tx);text-decoration:none;font-weight:700;font-size:15px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:transform .3s,box-shadow .3s}
+.pills a::before,.tags span::before{content:"# ";color:var(--r)}
+.pills a:hover{transform:translateY(-4px);box-shadow:0 0 22px var(--sh)}
+.scroll{position:absolute;bottom:max(28px,env(safe-area-inset-bottom,0px));left:50%;translate:-50% 0;display:grid;justify-items:center;gap:8px;color:var(--mu);font-size:13px;text-decoration:none;letter-spacing:.2em}
+.mouse{width:26px;height:42px;border:2px solid var(--mu);border-radius:14px;position:relative}
+.mouse::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--r);animation:wh 1.6s ease-in-out infinite}
+.chev{width:14px;height:14px;border-right:2px solid var(--mu);border-bottom:2px solid var(--mu);rotate:45deg;animation:bn 1.6s ease-in-out infinite}
+@keyframes bn{50%{translate:0 5px}}
+section{padding:100px 0}
+.rd{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 18px;margin-bottom:10px}
+.rd .ttl{font-size:clamp(44px,8vw,92px);line-height:1.05;color:var(--r)}
+.rd span:last-child{font-size:clamp(20px,3vw,32px);font-weight:700}
+.bar{height:10px;background:var(--tx);opacity:.88;width:min(100%,520px);margin-bottom:26px;border-radius:2px}
+.lead{color:var(--mu);max-width:36em;margin:0 0 42px}
+.glass{background:var(--gl);border:1px solid var(--gb);border-radius:24px;padding:28px;backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.hv:hover{transform:translateY(-10px) scale(1.025);border-color:var(--r);box-shadow:0 0 0 1px var(--r),0 0 28px var(--sh),0 0 64px var(--sh)}
+.glass h3{margin:0 0 10px;font-size:21px;line-height:1.4}
+.glass p{margin:0;color:var(--mu);font-size:16px}
+.ico{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;font-size:26px;margin-bottom:16px;background:linear-gradient(135deg,var(--r),var(--r2))}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.quote{font-size:clamp(20px,3vw,30px);font-weight:700;line-height:1.45;margin:0 0 36px;padding-left:18px;border-left:6px solid var(--r);max-width:26em}
+.sub{font-size:clamp(22px,3vw,30px);font-weight:900;margin:54px 0 18px;display:flex;align-items:center;gap:12px}
+.sub::before{content:"";width:14px;height:34px;background:var(--tx);flex:none}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;margin-bottom:34px}
+.stat b{display:block;font:400 clamp(40px,5.5vw,60px)/1.1 Anton,"Noto Sans KR",sans-serif;color:var(--r);font-variant-numeric:tabular-nums}
+.stat span{color:var(--mu);font-size:15px}
+.idx{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px;padding-top:20px}
+.oc{aspect-ratio:1;display:grid;place-content:center;text-align:center;position:relative;text-decoration:none;color:inherit;background:var(--gb);clip-path:polygon(30% 0,70% 0,100% 30%,100% 70%,70% 100%,30% 100%,0 70%,0 30%);transition:transform .35s,filter .35s}
+.oc::before{content:"";position:absolute;inset:3px;background:var(--bg);clip-path:inherit}
+.oc::after{content:"";position:absolute;inset:3px;background:var(--gl);clip-path:inherit}
+.oc>*{position:relative;z-index:2}
+.oc:hover{transform:translateY(-10px) scale(1.05);filter:drop-shadow(0 0 22px var(--sh))}
+.oc b{font:400 clamp(28px,3.8vw,40px)/1.1 Anton,sans-serif;color:var(--r);text-transform:uppercase}
+.oc span{display:block;font-weight:500;margin-top:6px}
+.road{list-style:none;margin:0 0 40px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;counter-reset:y}
+.road li{position:relative;margin-top:16px;padding-top:34px}
+.road li::before{counter-increment:y;content:counter(y)"학년";position:absolute;top:-16px;left:22px;font-weight:900;color:#fff;background:var(--r);padding:2px 16px;border-radius:6px;font-size:14px}
+.road li p{font-size:15px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.tab{font:700 15px "Noto Sans KR",sans-serif;color:var(--tx);background:var(--gl);border:1px solid var(--gb);border-radius:99px;padding:9px 20px;cursor:pointer;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:transform .3s,border-color .3s,box-shadow .3s}
+.tab:hover{transform:translateY(-3px);border-color:var(--r)}
+.tab[aria-selected="true"]{background:var(--r);border-color:var(--r);color:#fff;box-shadow:0 0 24px var(--sh)}
+.sum{color:var(--mu);font-size:15px;margin:0 0 14px}
+.tw{overflow-x:auto;padding:10px 18px}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:15.5px}
+th,td{padding:14px 10px;text-align:center;border-bottom:1px solid var(--gb)}
+th{color:var(--mu);font-weight:500;font-size:14px;border-bottom:2px solid var(--r)}
+td.n{text-align:left;font-weight:500}
+tbody tr{animation:in .5s both;animation-delay:var(--d)}
+tbody tr:hover{background:var(--gl)}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+.bd{display:inline-block;padding:2px 12px;border-radius:6px;font-size:13px;font-weight:700;border:1px solid currentColor}
+.bd.a{color:var(--k1)}
+.bd.b{color:var(--k2)}
+.bd.c{color:var(--k3)}
+.cd{color:var(--mu);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tags span{padding:6px 16px;border-radius:8px;background:var(--chip);font-weight:500;font-size:15px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:transform .3s,box-shadow .3s}
+.tags span:hover{transform:translateY(-5px);box-shadow:0 0 22px var(--sh)}
+.note{margin-top:18px;color:var(--mu);font-size:14px}
+.adm{display:grid;grid-template-columns:auto 1fr;gap:20px 28px;align-items:center}
+.adm .ico{margin:0;width:72px;height:72px;font-size:34px;animation:pl 2.4s ease-in-out infinite}
+@keyframes pl{50%{transform:scale(1.08);box-shadow:0 0 34px var(--sh)}}
+.btn{display:inline-block;margin-top:16px;padding:12px 28px;border-radius:10px;color:#fff;font-weight:700;text-decoration:none;background:linear-gradient(110deg,var(--r),var(--r2));transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 0 28px var(--sh)}
+footer{padding:40px 0 70px;text-align:center;color:var(--mu);font-size:14px}
+.fu{opacity:0;transform:translateY(44px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1),border-color .35s,box-shadow .35s;transition-delay:var(--d,0s)}
+.fu.in{opacity:1;transform:none}
+.fu.in:hover{transition-delay:0s}
+@media (max-width:760px){.wrap{padding:0 20px}section{padding:72px 0}.adm{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.blob,.geo,h1,.mouse::after,.chev,.adm .ico{animation:none}.fu{opacity:1;transform:none;transition:none}tbody tr{animation:none}}
+:root{--ga:#000000;--bl2:#8a8a96}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--ga:#f6f6f8;--bl2:#ffffff}}
+:root[data-theme="light"]{--ga:#f6f6f8;--bl2:#ffffff}
+@media (prefers-reduced-motion:reduce){.bg{animation:none}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="geo g1"></div><div class="geo g2"></div><div class="geo g3"></div></div>
+
+<header class="hero"><div class="wrap">
+<span class="eyebrow fu">Hansung University</span>
+<h1 class="fu" style="--d:.15s">AI·소프트웨어학과</h1>
+<p class="fu" style="--d:.3s">인공지능(AI)과 소프트웨어(SW) 개발 역량을 겸비한 융합형 실무 인재를 양성합니다.</p>
+<div class="pills fu" style="--d:.45s"><a href="#cur">커리큘럼</a><a href="#job">관련 취업 분야</a><a href="#adm">입시 방법</a></div>
+</div>
+<a class="scroll" href="#idx" aria-label="아래로 스크롤"><span class="mouse"></span><span class="chev"></span></a>
+</header>
+
+<section id="idx" style="padding-top:60px"><div class="wrap">
+<div class="rd fu"><span class="ttl">Index</span></div><div class="bar fu"></div>
+<div class="idx">
+<a class="oc fu" href="#intro"><b>Round 1</b><span>학과 소개</span></a>
+<a class="oc fu" style="--d:.1s" href="#cur"><b>Round 2</b><span>커리큘럼</span></a>
+<a class="oc fu" style="--d:.2s" href="#job"><b>Round 3</b><span>진로 및 전망</span></a>
+<a class="oc fu" style="--d:.3s" href="#adm"><b>Round 4</b><span>입시 방법</span></a>
+</div></div></section>
+
+<section id="intro"><div class="wrap">
+<div class="rd fu"><span class="ttl">Round 1</span><span>학과 소개</span></div><div class="bar fu"></div>
+<p class="quote fu" style="--d:.15s">4차 산업혁명 시대를 선도할 실용적인 AI·SW 전문가, 지금 AI·소프트웨어학과에서 시작하세요.</p>
+<p class="lead fu">체계적인 교육과정으로 소프트웨어 개발부터 AI 및 빅데이터 활용에 이르는 핵심 역량을 배우고, 융합 프로젝트 설계 및 운영 능력을 길러 미래 산업 환경에 바로 적응할 수 있는 전문가로 성장합니다.</p>
+<div class="sub fu" style="margin-top:0">학과 교육목표</div>
+<div class="grid2">
+<div class="glass hv fu"><div class="ico">🧠</div><h3>AI 이해 및 활용 역량 강화</h3><p>AI 및 빅데이터 분석·처리 기술로 다양한 산업 분야의 문제 해결책을 찾고, 이를 전략적으로 설계할 수 있는 능력을 기릅니다.</p></div>
+<div class="glass hv fu" style="--d:.1s"><div class="ico">💻</div><h3>소프트웨어 개발 능력 함양</h3><p>고급 소프트웨어 개발 기술을 익혀 기술적 문제를 해결하고 혁신적인 애플리케이션을 개발할 수 있는 능력을 기릅니다.</p></div>
+<div class="glass hv fu" style="--d:.2s"><div class="ico">🏭</div><h3>산업 현장 문제 해결 실무 역량</h3><p>산업 현장의 다양한 문제를 AI·소프트웨어 기반 접근 방식으로 창의적이고 혁신적으로 해결하며 전략적 의사결정을 내리는 능력을 기릅니다.</p></div>
+<div class="glass hv fu" style="--d:.3s"><div class="ico">📈</div><h3>비즈니스 전략 및 모델 설계 능력</h3><p>AI·소프트웨어 기술로 비즈니스 목표를 달성하는 전략적 사고와 프로젝트 관리, 비즈니스 모델 설계·운영 능력을 갖춘 리더와 관리자를 양성합니다.</p></div>
+</div>
+
+<div class="sub fu">학과 육성역량</div>
+<div class="grid2">
+<div class="glass hv fu"><h3>핵심역량</h3><div class="tags"><span>데이터사이언스 능력</span><span>AI 실무활용 능력</span><span>AI융합 프로젝트 능력</span></div></div>
+<div class="glass hv fu" style="--d:.1s"><h3>전공역량</h3><div class="tags"><span>데이터사이언스 이해 및 활용역량</span><span>AI 실무 활용 역량</span><span>AI 융합프로젝트 설계·운영 역량</span></div></div>
+</div>
+
+<div class="sub fu">이런 교육을 합니다</div>
+<div class="grid2">
+<div class="glass hv fu"><h3>AI 핵심교육</h3><p>다양한 직업현장에서 응용할 수 있는 AI 핵심교육</p></div>
+<div class="glass hv fu" style="--d:.1s"><h3>창의융합 교육</h3><p>AI를 기반으로 관심 분야의 문제해결 경험을 제공</p></div>
+<div class="glass hv fu" style="--d:.2s"><h3>현장중심 실무교육</h3><p>산업 현장의 이슈를 반영한 실무교육</p></div>
+<div class="glass hv fu" style="--d:.3s"><h3>디지털 전문교육</h3><p>대학의 창의융합교육 인프라를 활용한 디지털 전문교육</p></div>
+</div>
+</div></section>
+
+<section id="cur"><div class="wrap">
+<div class="rd fu"><span class="ttl">Round 2</span><span>커리큘럼</span></div><div class="bar fu"></div>
+<p class="lead fu" style="--d:.15s">1학년 기초부터 4학년 캡스톤디자인까지, 학기별 교과목을 확인해 보세요.</p>
+<div class="stats" id="stats"></div>
+<ol class="road">
+<li class="glass hv fu"><h3>기초 다지기</h3><p>인공지능기초, 파이썬 프로그래밍, 컴퓨터구조, 데이터통신, C프로그래밍</p></li>
+<li class="glass hv fu" style="--d:.1s"><h3>개발·데이터 심화</h3><p>객체지향프로그래밍, 자료구조 및 알고리즘, 데이터베이스, 데이터마이닝, 생성형 AI의 이해와 활용</p></li>
+<li class="glass hv fu" style="--d:.2s"><h3>AI 핵심 기술</h3><p>머신러닝과 딥러닝, 자연어처리, 컴퓨터비전, 웹프레임워크, 모바일 프로그래밍</p></li>
+<li class="glass hv fu" style="--d:.3s"><h3>융합 프로젝트</h3><p>AI 융합 캡스톤디자인</p></li>
+</ol>
+<div class="tabs fu" role="tablist" aria-label="학기 선택" id="tabs"></div>
+<p class="sum fu" id="sum"></p>
+<div class="glass tw fu"><table><thead><tr><th>교과구분</th><th>교과목코드</th><th style="text-align:left">교과목</th><th>학점</th><th>시간</th><th>이론</th><th>실습</th></tr></thead><tbody id="tb"></tbody></table></div>
+<p class="note fu">전기: 전공기초 · 전필: 전공필수 · 전선: 전공선택</p>
+</div></section>
+
+<section id="job"><div class="wrap">
+<div class="rd fu"><span class="ttl">Round 3</span><span>진로 및 전망</span></div><div class="bar fu"></div>
+<p class="lead fu" style="--d:.15s">부·복수 전공 융합에 따라 자신이 원하는 맞춤형 진로를 설계할 수 있습니다.</p>
+<div class="grid3">
+<div class="glass hv fu"><div class="ico">🧩</div><h3>AI 실무 활용 전문가</h3><p>AI와 빅데이터를 산업 현장에 활용하는 실무 전문가</p></div>
+<div class="glass hv fu" style="--d:.1s"><div class="ico">⌨️</div><h3>소프트웨어 개발자</h3><p>웹, 모바일, 데이터 기반 애플리케이션을 개발하는 개발자</p></div>
+<div class="glass hv fu" style="--d:.2s"><div class="ico">🚀</div><h3>AI융합 프로젝트 전문가</h3><p>융합 프로젝트를 설계하고 운영하는 전문가</p></div>
+</div>
+<div class="sub fu">관련 자격증</div>
+<div class="tags fu"><span>정보처리기사</span><span>정보보안기사</span><span>정보기기운용기사</span><span>리눅스마스터</span><span>네트워크관리사</span><span>OCP</span><span>OCJP</span><span>빅데이터분석기사</span><span>ADsP (데이터분석 준전문가)</span><span>SQLD (SQL 개발자)</span><span>클라우드 자격증 (AWS, Azure, Google Cloud)</span></div>
+</div></section>
+
+<section id="adm"><div class="wrap">
+<div class="rd fu"><span class="ttl">Round 4</span><span>입시 방법</span></div><div class="bar fu"></div>
+<div class="glass hv adm fu" style="--d:.15s"><div class="ico">📝</div>
+<div><h3>모집 인원, 전형, 일정은 공식 모집요강에서 확인하세요</h3><p>입시 정보는 해마다 바뀝니다. 지원 전에 한성대학교 공식 홈페이지의 최신 모집요강을 꼭 확인해 주세요.</p>
+<a class="btn" href="https://www.hansung.ac.kr" target="_blank" rel="noopener">한성대학교 공식 홈페이지</a></div></div>
+</div></section>
+<footer>한성대학교 AI·소프트웨어학과 소개</footer>
+
+<script>
+(function(){
+var T={'1-1':[['전기','W080001','인공지능기초',2,1],['전기','W080002','파이썬 프로그래밍',1,2],['전선','W080013','컴퓨터구조',2,1],['전선','W080024','데이터통신',2,1],['전선','W080034','NVIDIA DLI(프리인턴십)',2,1]],
+'1-2':[['전선','W080012','웹프로그래밍',1,2],['전필','W080015','C프로그래밍',1,2],['전선','W080016','AI를 위한 기초수학 Ⅰ',2,1],['전기','W080035','데이터사이언스기초',1,2]],
+'2-1':[['전선','W080003','AI를 위한 기초수학 Ⅱ',2,1],['전필','W080004','데이터마이닝',1,2],['전필','W080019','객체지향프로그래밍',1,2],['전선','W080020','운영체제',2,1]],
+'2-2':[['전선','W080010','생성형 AI의 이해와 활용',2,1],['전선','W080021','자료구조 및 알고리즘',2,1],['전필','W080023','데이터베이스',1,2],['전선','W080029','웹프레임워크1',1,2]],
+'3-1':[['전필','W080025','데이터사이언스 프로그래밍',1,2],['전필','W080026','머신러닝과 딥러닝',1,2],['전선','W080027','웹프레임워크2',1,2],['전필','W080028','소프트웨어공학',2,1]],
+'3-2':[['전선','W080030','자연어처리',1,2],['전선','W080031','컴퓨터비전',1,2],['전선','W080032','모바일 프로그래밍',1,2],['전필','W080033','오픈소스소프트웨어',2,1],['전선','W080036','AI 3D 콘텐츠 프로그래밍',1,2]],
+'4-1':[['전필','W080008','AI 융합 캡스톤디자인',0,3]]};
+var KEYS=Object.keys(T),CL={'전기':'a','전필':'b','전선':'c'};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+// 통계 (데이터에서 계산)
+var all=[].concat.apply([],KEYS.map(function(k){return T[k]})),cnt={'전기':0,'전필':0,'전선':0};all.forEach(function(r){cnt[r[0]]++});
+var st=document.getElementById('stats');
+[[all.length,'전공 교과목'],[cnt['전기'],'전공기초'],[cnt['전필'],'전공필수'],[cnt['전선'],'전공선택']].forEach(function(s,i){var d=el('div','glass hv stat fu');d.style.setProperty('--d',(i*.08)+'s');d.appendChild(el('b',null,s[0]+'개'));d.appendChild(el('span',null,s[1]));st.appendChild(d)});
+// 학기 탭 + 표
+var tabs=document.getElementById('tabs'),tb=document.getElementById('tb'),sum=document.getElementById('sum');
+function show(k){var rows=T[k],c={'전기':0,'전필':0,'전선':0};tb.textContent='';
+ rows.forEach(function(r,i){c[r[0]]++;var tr=el('tr');tr.style.setProperty('--d',(i*.06)+'s');var td=el('td');td.appendChild(el('span','bd '+CL[r[0]],r[0]));tr.appendChild(td);
+  tr.appendChild(el('td','cd',r[1]));tr.appendChild(el('td','n',r[2]));tr.appendChild(el('td',null,'3'));tr.appendChild(el('td',null,'3'));tr.appendChild(el('td',null,r[3]));tr.appendChild(el('td',null,r[4]));tb.appendChild(tr)});
+ sum.textContent=k.replace('-','학년 ')+'학기 · '+rows.length+'과목 · 전기 '+c['전기']+' · 전필 '+c['전필']+' · 전선 '+c['전선'];
+ Array.prototype.forEach.call(tabs.children,function(b){b.setAttribute('aria-selected',b.dataset.k===k)})}
+KEYS.forEach(function(k){var b=el('button','tab',k.replace('-','학년 ')+'학기');b.type='button';b.dataset.k=k;b.setAttribute('role','tab');b.addEventListener('click',function(){show(k)});tabs.appendChild(b)});
+show('1-1');
+
+})();
+</script>
+<script src="common.js" defer></script>
+</body>
+</html>
